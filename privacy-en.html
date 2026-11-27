@@ -23,7 +23,7 @@
 <body>
 
     <h1>AquaMaster: Aquarium Log Book - Privacy Policy</h1>
-    <p style="color: #8e8e93;">Last Updated: May 17, 2026</p>
+    <p style="color: #8e8e93;">Last Updated: 【DATE】</p>
 
     <p>Welcome to "AquaMaster: Aquarium Log Book" (also known as "水族大師日誌 - 魚缸換水提醒與養魚紀錄", hereinafter referred to as "the App"). We highly value your privacy and are committed to protecting your personal information. This Privacy Policy explains how the App handles your data.</p>
 
@@ -39,8 +39,24 @@
     <br><strong>Our Promise</strong>: The camera is strictly used to assist you in capturing the color status of your water test strips for local calibration and pre-filling. <strong>The captured images are only processed in temporary memory for analysis and are never saved to your photo library, nor uploaded to any external server or shared with third parties.</strong></p>
 
     <h3>📍 Location Permission</h3>
-    <p>When you use the weather correlation feature (integrated with Apple WeatherKit) during water analysis, the App will request "While Using the App" location permission.
-    <br><strong>Our Promise</strong>: Location data is used strictly to retrieve real-time local atmospheric pressure and temperature to assist in analyzing the environmental climate's impact on your tank's ecology. <strong>We query weather data locally and instantaneously; we never track, log, or store your location history, nor do we upload your location data to the developer or any unrelated third parties.</strong></p>
+    <h4>Version 1.14 and later</h4>
+    <p>The weather forecast feature (Apple WeatherKit, paid plans) shows the forecast for a "weather location" that you choose. You can search for a city (no location permission needed) or tap "Use current location"; only the latter shows the "While Using the App" permission prompt. If you have already granted location permission but have not set a weather location, the App may read your current location without a prompt (possibly more than once, until you confirm or dismiss the suggestion) to suggest a city on the home screen. It is not saved as your weather location until you confirm.
+    <br><strong>Our Promise</strong>:</p>
+    <ul>
+        <li>Your location is reduced in precision (about 10 km) before it is used or saved.</li>
+        <li>Your weather location and the latest weather data are saved on your device. The App does not sync them across devices through iCloud (they may be included in your device backups). You can clear the location at any time in Settings → Weather location, including after returning to the free plan. Deleting the App also removes this data from your device (existing device backups excepted).</li>
+        <li>To get forecasts, the approximate location is sent to Apple. When you use your current location, or when the App suggests a city for you, the approximate location is also used to look up the place name with Apple. When you search for a city, the text you type is sent to Apple.</li>
+        <li>The App does not keep a history of your movements, and the developer does not receive your location data.</li>
+    </ul>
+
+    <h4>Version 1.13 and earlier</h4>
+    <ul>
+        <li>The weather feature shows the air pressure and temperature at your current location. On paid plans, when the home screen shows the weather, the App asks for the "While Using the App" location permission and reads your current location.</li>
+        <li>In version 1.11.1 and earlier, if you had granted location permission, the App might read your location at launch to fetch the weather even on the free plan.</li>
+        <li>The App asks the system for an accuracy of about 1 km. The coordinates it receives are not reduced any further and are sent to Apple WeatherKit to get the weather (the coordinates provided by the system may be more precise than 1 km).</li>
+        <li>The App does not save your location. It only records on your device the time of the last weather request. The developer does not receive your location data.</li>
+        <li>These versions have no "Weather location" setting. If you do not want the App to use your location, turn off its location permission in iOS Settings → Privacy &amp; Security → Location Services.</li>
+    </ul>
 
     <h2>2. Collection and Use of Personal Information</h2>
     <p>This App <strong>does not require</strong> users to register an account, and <strong>does not collect</strong> any personally identifiable information (such as your name, email address, or phone number). However, to support the continuous operation of the free version, the App integrates a third-party advertising service:</p>
@@ -58,7 +74,7 @@
     <p>The App supports Apple's <strong>iCloud Service (CloudKit)</strong> to enable automatic data synchronization across your multiple iOS devices (e.g., iPhone and iPad). This synchronization process occurs entirely within Apple's secure ecosystem. The developer does not have access to your iCloud container data.</p>
 
     <h2>4. Third-Party Services and SDKs</h2>
-    <p>The App may utilize native Apple frameworks (such as WeatherKit to retrieve local weather data for correlating weather with water parameter trends). These services adhere to Apple's standard privacy policies. The App does not collect any personal data through these third-party services.</p>
+    <p>The App uses native Apple services: WeatherKit (weather forecasts, including downloading the weather data attribution mark from Apple) and MapKit (city search and place names). The data sent to these services is described above and is handled under Apple's Privacy Policy. The developer does not receive your personal data through these services. MapKit is used only in version 1.14 and later; earlier versions use WeatherKit only.</p>
 
     <h2>5. Changes to This Privacy Policy</h2>
     <p>We may update this Privacy Policy from time to time. You are advised to review this page periodically for any changes. Changes to this Privacy Policy are effective immediately when they are posted on this page.</p>
